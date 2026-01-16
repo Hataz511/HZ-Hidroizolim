@@ -1,0 +1,17 @@
+/* Ngjyrat bazë */
+:root {
+  --blue: hsl(213, 58%, 7%);
+  --gray: #f5f5f5;
+}
+header {
+        background: linear-gradient(135deg, #0b192e, #6c757d);}
+/* Navbar */
+.navbar {
+  transition: all 0.3s ease;
+}
+/* Responsivitet */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+}

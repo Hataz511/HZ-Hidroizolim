@@ -1,0 +1,117 @@
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f2f4f7;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #1a3c6e;
+    }
+
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: #9fc4ff !important;
+    }
+
+    /* Header */
+   header {
+  width: 100%;
+  padding: 6rem 1.5rem 3rem; /* top, left-right, bottom */
+  text-align: center;
+  background-color: #f8f9fa; /* ose transparent */
+}
+
+header h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700;
+  margin-top: 2rem;  /* rrit hapësirën nga maja e header */
+  margin-bottom: 0.8rem;
+  color: #1a3c6e; /* ngjyra e kërkuar */
+}
+
+header p {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+ color: #1a3c6e; /* ngjyra e kërkuar */
+}
+
+    section {
+      padding: 60px 0;
+    }
+
+    .section-title {
+      color: #1a3c6e;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .content-box {
+      background-color: #e3e8ef;
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+    }
+
+    .content-box h4 {
+      color: #1a3c6e;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background-color: #1a3c6e;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+    }
+  /* ===== FOOTER MODERN ===== */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a); /* deep blue */
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+footer span#currentYear {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* Hover efekt (nëse shton linke më vonë) */
+footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    padding: 18px 0;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}

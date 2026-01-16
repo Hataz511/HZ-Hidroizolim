@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeka Hidroizolim - Kontakti</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top HZ-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-uppercase" href="Ballina.html">
+      Zeka Hidroizolim
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="Ballina.html">Ballina</a></li>
+        <li class="nav-item"><a class="nav-link" href="RrethNesh.html">Rreth nesh</a></li>
+        <li class="nav-item"><a class="nav-link" href="Sherbimet.html">Shërbimet</a></li>
+        <li class="nav-item"><a class="nav-link" href="Projektet.html">Projektet</a></li>
+        <li class="nav-item"><a class="nav-link" href="materialet.html">Materialet</a></li>
+        <li class="nav-item"><a class="nav-link" href="Klientet&Testimonialet.html">Klientët</a></li>
+        <li class="nav-item"><a class="nav-link" href="Informues&edukativ.html">Informues & Edukativ</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Kontakti</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="HZ-header">
+  <h1 class="HZ-header-title">Na Kontaktoni!</h1>
+  <p class="HZ-header-text">
+    Jemi gati t’ju ndihmojmë me shërbime profesionale të hidroizolimit.
+  </p>
+</header>
+
+<!-- MAIN -->
+<main class="container my-5 HZ-main">
+  <div class="row">
+
+    <!-- FORMA -->
+    <div class="col-md-6 mb-4">
+      <h2 class="HZ-section-title">Dërgo një mesazh</h2>
+
+      <form id="HZ-contactForm" class="HZ-contact-form">
+        <div class="mb-3">
+          <label class="form-label">Emri</label>
+          <input type="text" class="form-control" placeholder="Shkruani emrin tuaj" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="Shkruani email-in tuaj" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Mesazhi</label>
+          <textarea class="form-control" rows="5" placeholder="Shkruani mesazhin tuaj" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary HZ-btn">
+          Dërgo
+        </button>
+      </form>
+    </div>
+
+    <!-- INFO -->
+    <div class="col-md-6">
+      <h2 class="HZ-section-title">Informacione Kontakti</h2>
+
+      <div class="HZ-contact-info">
+        <p><i class="fas fa-map-marker-alt"></i> Vushtrri, Kosovë</p>
+        <p><i class="fas fa-phone"></i> +383 49 717 899</p>
+        <p><i class="fas fa-envelope"></i> zekaizolim@gmail.com</p>
+        <p><i class="fas fa-clock"></i> Hënë – Premte: 08:00 – 18:00</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="HZ-footer">
+  <div class="HZ-footer-container">
+
+    
+
+   <!-- NAVIGIM --> 
+
+
+    <div class="HZ-footer-column"> 
+      <h6 class="HZ-footer-subtitle">Agjenda</h6> 
+      <ul class="HZ-footer-links"> 
+        <li><a href="Ballina.html">Ballina</a></li>
+         <li><a href="RrethNesh.html">Rreth Nesh</a></li> 
+         <li><a href="Sherbimet.html">Shërbimet</a></li> 
+         <li><a href="Projektet.html">Projektet</a></li> 
+         <li><a href="materialet.html">Materialet</a></li>
+          <li><a href="Klientet&Testimonialet.html">Klientet</a></li>
+           <li><a href="Informues&edukativ.html">Informues&Edukativ</a></li> 
+           <li><a href="contact.html">Kontakti</a></li>
+           </ul>
+           </div>
+
+    <div class="HZ-footer-column">
+  <h6 class="HZ-footer-subtitle">Na ndiqni</h6>
+
+  <div class="HZ-social-icons">
+    <a href="https://www.facebook.com/izolim.izolimi.1/" target="_blank" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.instagram.com/zeka_izolim/" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="mailto:zekaizolim@gmail.com" aria-label="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+</div>
+<!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>&copy; <span id="currentYear"></span> Zeka Hidroizolim. Të gjitha të drejtat e rezervuara.</p>
+  </div>
+</footer>
+
+
+
+<!-- JS -->
+<script>
+  document.getElementById("currentYear").textContent = new Date().getFullYear();
+</script>
+<script src="contact.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

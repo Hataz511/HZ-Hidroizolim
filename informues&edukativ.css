@@ -1,0 +1,435 @@
+
+
+   body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #1a3c6e;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 1rem 2rem;
+      background-color: #e8f0fe;
+    }
+ .navbar {
+  background-color: var(--blue-dark) !important;
+  padding: 0.8rem 0;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+/* Logo */
+.navbar-brand {
+  color: var(--white) !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  font-weight: bold;
+}
+
+
+
+/* Linket */
+.navbar .nav-link {
+  color: rgba(23, 43, 110, 0.9) !important;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+
+.chat-box {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    background: #1a3c6e;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.message {
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    max-width: 90%;
+    word-wrap: break-word;
+}
+
+.user {
+    background: #d1e7ff;
+    align-self: flex-end;
+}
+
+.bot {
+    background: #f1f1f1;
+    align-self: flex-start;
+}
+
+.chat-footer {
+    padding: 0.5rem 1rem;
+    display: flex;
+    gap: 0.5rem;
+    border-top: 1px solid #ddd;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.chat-footer button {
+    background: #1a3c6e;
+    color: #fff;
+    border: none;
+    padding: 0 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.chat-footer button:hover {
+    background: #14509e;
+}
+
+/* responsive */
+@media (max-width: 480px){
+    .chat-box {
+        max-width: 100%;
+    }
+}
+#chatModal .chat-footer input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  min-width: 0;
+}
+
+#chatModal .chat-footer button {
+  min-width: 90px; /* butoni më i dukshëm */
+  padding: 0 1rem;
+}
+#hidroizolim h2 {
+  font-size:2rem;
+  font-weight:700;
+}
+
+#hidroizolim h3 {
+  color:#14509e;
+  margin-top:1.5rem;
+}
+
+#hidroizolim p {
+  font-size:1rem;
+}
+#hidroizolim {
+  padding-right: 480px; /* hapësira për chatbox kur hapet */
+}
+@media (max-width: 768px) {
+  #hidroizolim {
+    padding-right: 0;
+  }
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #1a3c6e;
+    background-color: #f9f9f9;
+}
+
+#hidroizolim h2, #hidroizolim h3 {
+    font-family: 'Merriweather', serif;
+}
+/* Footer */
+    footer {
+      background-color: #1a3c6e;
+      color: #f1f1f1;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #f1f1f1;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffd700;
+      text-decoration: underline;
+    }
+
+
+/* Animacion fade-up për secilën seksion të tekstit */
+.hidroizolim-text section {
+  background-color: #ffffff;
+  border-left: 6px solid #004080;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.7s forwards;
+}
+
+.hidroizolim-text section:nth-child(1) { animation-delay: 0.2s; }
+.hidroizolim-text section:nth-child(2) { animation-delay: 0.4s; }
+.hidroizolim-text section:nth-child(3) { animation-delay: 0.6s; }
+.hidroizolim-text section:nth-child(4) { animation-delay: 0.8s; }
+.hidroizolim-text section:nth-child(5) { animation-delay: 1s; }
+.hidroizolim-text section:nth-child(6) { animation-delay: 1.2s; }
+.hidroizolim-text section:nth-child(7) { animation-delay: 1.4s; }
+.hidroizolim-text section:nth-child(8) { animation-delay: 1.6s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animacion për foton */
+.hidroizolim-foto img {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.7s forwards;
+  animation-delay: 2s;
+}
+
+
+
+/* Animacion për shfaqjen e seksionit */
+.hidroizolim-grid > div {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.7s forwards;
+}
+
+.hidroizolim-grid > div:nth-child(1) { animation-delay: 0.2s; }
+.hidroizolim-grid > div:nth-child(2) { animation-delay: 0.4s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Font modern */
+body, h2, h3, p {
+  font-family: 'Poppins', sans-serif;
+}
+
+.tip {
+  margin-top:1.5rem;
+  background-color:#e0f0ff;
+  padding:1rem 1.5rem;
+  border-left:4px solid #1a3c6e;
+  border-radius:6px;
+}
+/* ===== FOOTER MODERN ===== */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a); /* deep blue */
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+footer span#currentYear {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* Hover efekt (nëse shton linke më vonë) */
+footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    padding: 18px 0;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}
+
+.hidroizolim-video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidroizolim-video video {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+  background: #000;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hidroizolim-video video {
+    max-width: 100%;
+  }
+}
+/* CHAT MODAL - DEFAULT (DESKTOP) */
+#chatModal {
+  display: none;
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 450px;
+  max-height: 95vh;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 1001;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CHAT BODY */
+#chatModal .chat-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 992px) {
+  #chatModal {
+    width: 380px;
+    bottom: 70px;
+    right: 15px;
+  }
+
+  #chatIcon img {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 576px) {
+  #chatModal {
+    width: 100%;
+    height: 100vh;
+    max-height: 100vh;
+    bottom: 0;
+    right: 0;
+    border-radius: 0;
+  }
+
+  #chatIcon {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  #chatIcon img {
+    width: 40px;
+    height: 40px;
+  }
+
+  #chatModal .chat-header {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+
+  #chatModal .chat-footer input {
+    font-size: 0.9rem;
+  }
+
+  #chatModal .chat-footer button {
+    font-size: 0.9rem;
+  }
+}
+/* ================= MINI KONSULTIM – SAFE MARGINS ================= */
+
+/* DEFAULT (DESKTOP) */
+#chatModal {
+  right: 24px;
+  bottom: 96px;
+  width: 450px;
+  max-height: 80vh;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 992px) {
+  #chatModal {
+    right: 20px;
+    bottom: 88px;
+    width: min(420px, 90vw);   /* respekton ekranin */
+    max-height: 75vh;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 576px) {
+  #chatModal {
+    left: 16px;
+    right: 16px;
+    bottom: 84px;
+    width: auto;               /* lejon margjina natyrale */
+    max-height: 65vh;          /* sipas lartësisë së ekranit */
+    border-radius: 16px;
+  }
+}
+
+/* ================= VERY SMALL PHONES ================= */
+@media (max-width: 360px) {
+  #chatModal {
+    left: 12px;
+    right: 12px;
+    bottom: 76px;
+    max-height: 60vh;
+  }
+}
+
+

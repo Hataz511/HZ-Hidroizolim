@@ -1,0 +1,244 @@
+
+    /* =====================
+       BODY & HEADER
+    ====================== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fb;
+      color: #1a3c6e;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 1rem 2rem;
+      background-color: #e8f0fe;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 1rem;
+      color: #1a3c6e;
+    }
+
+    header p {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* =====================
+       NAVBAR
+    ====================== */
+    .navbar {
+      background-color: #1a3c6e;
+    }
+
+    .navbar .nav-link {
+      color: #fff;
+      margin-right: 0.5rem;
+    }
+
+    .navbar .nav-link.active {
+      font-weight: 600;
+      color: #ffd700;
+    }
+    nav.navbar .navbar-brand {
+  color: #ffffff !important;
+}
+
+    /* =====================
+       TESTIMONIALS SECTION
+    ====================== */
+    .testimonials {
+      padding: 4rem 1rem;
+      background: #1a3c6e;
+      color: #fff;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+      justify-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .testimonial-card {
+      background: #fff;
+      color: #333;
+      padding: 1.8rem;
+      border-radius: 18px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+      width: 100%;
+      max-width: 320px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.18);
+    }
+
+    .testimonial-card img {
+      width: 85px;
+      height: 85px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid #1a3c6e;
+      cursor: pointer;
+    }
+
+    .testimonial-card h3 {
+      color: #1a3c6e;
+      margin-bottom: 0.4rem;
+    }
+
+    .testimonial-card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .stars {
+      color: #f5b50a;
+      font-size: 1.2rem;
+      margin-top: 0.4rem;
+    }
+
+    /* =====================
+       FORM TO ADD TESTIMONIAL
+    ====================== */
+    .add-testimonial {
+      padding: 3rem 1rem;
+      text-align: center;
+      background: #f9f9f9;
+    }
+
+    .add-testimonial h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #1a3c6e;
+    }
+
+    .add-testimonial form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .add-testimonial input,
+    .add-testimonial textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      resize: none;
+    }
+
+    .add-testimonial button {
+      padding: 0.8rem 2rem;
+      background: #1a3c6e;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .add-testimonial button:hover {
+      background: #16305a;
+    }
+
+    /* Star rating input */
+    .stars-input input { display: none; }
+    .stars-input label {
+      font-size: 1.5rem;
+      color: #ccc;
+      cursor: pointer;
+      transition: color 0.3s;
+      margin-right: 5px;
+    }
+    .stars-input input:checked ~ label,
+    .stars-input label:hover,
+    .stars-input label:hover ~ label {
+      color: #f5b50a;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.8rem; }
+      header p { font-size: 0.95rem; }
+      .testimonial-card { padding: 1.5rem; max-width: 90%; }
+      .add-testimonial h2 { font-size: 1.7rem; }
+    }
+    /* Footer */
+    footer {
+      background-color: #1a3c6e;
+      color: #f1f1f1;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #f1f1f1;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffd700;
+      text-decoration: underline;
+    }
+    /* ===== FOOTER MODERN ===== */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a); /* deep blue */
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+footer span#currentYear {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* Hover efekt (nëse shton linke më vonë) */
+footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    padding: 18px 0;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}
+
+  

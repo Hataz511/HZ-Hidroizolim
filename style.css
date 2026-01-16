@@ -1,0 +1,798 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Body bazë */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;       /* gjithmonë të mbulojë lartësinë e ekranit */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Përmbajtja e header/hero + body brenda */
+.main-content {
+  flex: 1;                  /* rritet automatikisht për të mbushur hapësirën */
+  padding: 2rem 1rem;       /* padding fleksibël për çdo pajisje */
+}
+
+/* Teksti fleksibël për çdo pajisje */
+h1, h2, p {
+  margin: 0.5rem 0;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* Mobile responsive */
+@media (max-width: 576px) {
+  .main-content {
+    padding: 1.5rem 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;      /* përshtat fontin për telefon */
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+a{
+    text-decoration: none;
+
+}
+
+
+/* =========================
+   Ngjyrat bazë
+========================= */
+:root {
+  --blue-dark: hsl(212, 40%, 47%);
+  --blue-light: #1e3a5f;
+  --white: #ffffff;
+}
+
+/* =========================
+   NAVBAR – Bazë
+========================= */
+.navbar {
+  background-color: var(--blue-dark) !important;
+  padding: 0.8rem 0;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar-brand {
+  color: var(--white) !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+
+
+/* Linket */
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  border-radius: 6px;
+}
+
+/* Hover & Active */
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ffffff !important;
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* Hamburger */
+.navbar-toggler {
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* =========================
+   Navbar pas scroll (opsionale)
+========================= */
+.navbar.scrolled {
+  background-color: #02132b !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   DESKTOP & LAPTOP
+========================= */
+@media (min-width: 992px) {
+  .navbar-nav {
+    gap: 0.3rem;
+  }
+}
+
+/* =========================
+   TABLET & TELEFON
+========================= */
+@media (max-width: 991px) {
+
+  .navbar-collapse {
+    background-color: var(--blue-dark);
+    padding: 1rem;
+    border-radius: 10px;
+    margin-top: 0.5rem;
+  }
+
+  .navbar .nav-link {
+    padding: 0.7rem 1rem;
+    margin-bottom: 0.3rem;
+  }
+}
+
+/* =========================
+   TELEFON i vogël
+========================= */
+@media (max-width: 576px) {
+
+  .navbar-brand {
+    font-size: 1rem;
+  }
+
+  .navbar {
+    padding: 0.6rem 0;
+  }
+}
+
+
+/* carousel */
+/*
+.carousel{
+    height: 100vh;
+    margin-top: -50px;
+    width: 100vw;
+    overflow: hidden;
+    position: relative;
+}
+.carousel .list .item{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0 0 0 0;
+}
+
+.carousel .list .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.carousel .list .item .content{
+    position: absolute;
+    top: 20%;
+    width: 1140px;
+    max-width: 80%;
+    left: 40%;
+    transform: translateX(-50%);
+    padding-right: 30%;
+    box-sizing: border-box;
+    color: #fff;
+    text-shadow: 0 5px 10px #0004;
+}
+.carousel .list .item .author{
+    font-weight: bold;
+    letter-spacing: 10px;
+}
+.carousel .list .item .title,
+.carousel .list .item .topic{
+    font-size: 5em;
+    font-weight: bold;
+    line-height: 1.3em;
+}
+.carousel .list .item .topic{
+    color: #f1683a;
+}
+.carousel .list .item .buttons{
+    display: grid;
+    grid-template-columns: repeat(2, 130px);
+    grid-template-rows: 40px;
+    gap: 5px;
+    margin-top: 20px;
+}
+.carousel .list .item .buttons button{
+    border: none;
+    background-color: #eee;
+    letter-spacing: 3px;
+    font-family: Poppins;
+    font-weight: 500;
+}
+.carousel .list .item .buttons button:nth-child(2){
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #eee;
+}
+    
+    /* Carousel responsive */
+.carousel {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    margin-top: -50px;
+}
+
+.carousel .list .item {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+}
+
+.carousel .list .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Content mbi imazh */
+.carousel .list .item .content {
+    position: absolute;
+    top: 15%;
+    left: 25%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 800px;
+    color: #fff;
+    text-shadow: 0 5px 10px rgba(0,0,0,0.5);
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+/* Autor, titull dhe topic */
+.carousel .list .item .author {
+    font-weight: bold;
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+}
+
+.carousel .list .item .title {
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.carousel .list .item .topic {
+    font-size: 1.5rem;
+    color: #f1683a;
+    margin-bottom: 1rem;
+}
+
+/* Përshkrimi */
+.carousel .list .item .des {
+    font-size: 1rem;
+    line-height: 1.4;
+    max-width: 100%;
+    background: rgba(0,0,0,0.4);
+    padding: 0.8rem;
+    border-radius: 8px;
+    word-wrap: break-word;
+    margin-left: 0; /* pak më majtas */
+}
+
+/* Buttons */
+.carousel .list .item .buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.carousel .list .item .buttons button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #eee;
+    color: #333;
+    cursor: pointer;
+    font-family: Poppins, sans-serif;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+.carousel .list .item .buttons button:nth-child(2) {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #eee;
+}
+
+/* Media Queries për responsive */
+@media (max-width: 1200px) {
+    .carousel .list .item .title { font-size: 2.5rem; }
+    .carousel .list .item .topic { font-size: 1.2rem; }
+    .carousel .list .item .des { font-size: 0.95rem; }
+}
+
+@media (max-width: 992px) {
+    .carousel .list .item .title { font-size: 2rem; }
+    .carousel .list .item .topic { font-size: 1rem; }
+    .carousel .list .item .des { font-size: 0.9rem; padding: 0.6rem; }
+}
+
+@media (max-width: 768px) {
+    .carousel .list .item .content {
+        top: 10%;
+        width: 95%;
+        padding: 0.8rem;
+    }
+    .carousel .list .item .title { font-size: 1.5rem; }
+    .carousel .list .item .topic { font-size: 0.9rem; }
+    .carousel .list .item .des { font-size: 0.85rem; padding: 0.5rem; }
+    .carousel .list .item .buttons { flex-direction: column; gap: 5px; }
+}
+
+@media (max-width: 480px) {
+    .carousel {
+        height: auto; /* lartësia përshtatet me përmbajtjen */
+    }
+    .carousel .list .item img { height: auto; }
+    .carousel .list .item .content {
+        top: 5%;
+        padding: 0.5rem;
+    }
+    .carousel .list .item .title { font-size: 1.2rem; }
+    .carousel .list .item .topic { font-size: 0.8rem; }
+    .carousel .list .item .des { font-size: 0.75rem; }
+}
+
+
+/* thumbail */
+.thumbnail{
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    width: max-content;
+    z-index: 100;
+    display: flex;
+    gap: 20px;
+}
+.thumbnail .item{
+    width: 150px;
+    height: 220px;
+    flex-shrink: 0;
+    position: relative;
+}
+.thumbnail .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.thumbnail .item .content{
+    color: #fff;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+}
+.thumbnail .item .content .title{
+    font-weight: 500;
+}
+.thumbnail .item .content .description{
+    font-weight: 300;
+}
+/* arrows */
+.arrows{
+    position: absolute;
+    top: 80%;
+    right: 52%;
+    z-index: 100;
+    width: 300px;
+    max-width: 30%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.arrows button{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #eee4;
+    border: none;
+    color: #fff;
+    font-family: monospace;
+    font-weight: bold;
+    transition: .5s;
+}
+.arrows button:hover{
+    background-color: #fff;
+    color: #000;
+}
+
+/* animation */
+.carousel .list .item:nth-child(1){
+    z-index: 1;
+}
+
+/* animation text in first item */
+
+.carousel .list .item:nth-child(1) .content .author,
+.carousel .list .item:nth-child(1) .content .title,
+.carousel .list .item:nth-child(1) .content .topic,
+.carousel .list .item:nth-child(1) .content .des,
+.carousel .list .item:nth-child(1) .content .buttons
+{
+    transform: translateY(50px);
+    filter: blur(20px);
+    opacity: 0;
+    animation: showContent .5s 1s linear 1 forwards;
+}
+@keyframes showContent{
+    to{
+        transform: translateY(0px);
+        filter: blur(0px);
+        opacity: 1;
+    }
+}
+.carousel .list .item:nth-child(1) .content .title{
+    animation-delay: 1.2s!important;
+}
+.carousel .list .item:nth-child(1) .content .topic{
+    animation-delay: 1.4s!important;
+}
+.carousel .list .item:nth-child(1) .content .des{
+    animation-delay: 1.6s!important;
+}
+.carousel .list .item:nth-child(1) .content .buttons{
+    animation-delay: 1.8s!important;
+}
+/* create animation when next click */
+.carousel.next .list .item:nth-child(1) img{
+    width: 150px;
+    height: 220px;
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    border-radius: 30px;
+    animation: showImage .5s linear 1 forwards;
+}
+@keyframes showImage{
+    to{
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+    }
+}
+
+.carousel.next .thumbnail .item:nth-last-child(1){
+    overflow: hidden;
+    animation: showThumbnail .5s linear 1 forwards;
+}
+.carousel.prev .list .item img{
+    z-index: 100;
+}
+@keyframes showThumbnail{
+    from{
+        width: 0;
+        opacity: 0;
+    }
+}
+.carousel.next .thumbnail{
+    animation: effectNext .5s linear 1 forwards;
+}
+
+@keyframes effectNext{
+    from{
+        transform: translateX(150px);
+    }
+}
+
+/* running time */
+
+.carousel .time{
+    position: absolute;
+    z-index: 1000;
+    width: 0%;
+    height: 3px;
+    background-color: #f1683a;
+    left: 0;
+    top: 0;
+}
+
+.carousel.next .time,
+.carousel.prev .time{
+    animation: runningTime 3s linear 1 forwards;
+}
+@keyframes runningTime{
+    from{ width: 100%}
+    to{width: 0}
+}
+
+
+/* prev click */
+
+.carousel.prev .list .item:nth-child(2){
+    z-index: 2;
+}
+
+.carousel.prev .list .item:nth-child(2) img{
+    animation: outFrame 0.5s linear 1 forwards;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+@keyframes outFrame{
+    to{
+        width: 150px;
+        height: 220px;
+        bottom: 50px;
+        left: 50%;
+        border-radius: 20px;
+    }
+}
+
+.carousel.prev .thumbnail .item:nth-child(1){
+    overflow: hidden;
+    opacity: 0;
+    animation: showThumbnail .5s linear 1 forwards;
+}
+.carousel.next .arrows button,
+.carousel.prev .arrows button{
+    pointer-events: none;
+}
+.carousel.prev .list .item:nth-child(2) .content .author,
+.carousel.prev .list .item:nth-child(2) .content .title,
+.carousel.prev .list .item:nth-child(2) .content .topic,
+.carousel.prev .list .item:nth-child(2) .content .des,
+.carousel.prev .list .item:nth-child(2) .content .buttons
+{
+    animation: contentOut 1.5s linear 1 forwards!important;
+}
+
+@keyframes contentOut{
+    to{
+        transform: translateY(-150px);
+        filter: blur(20px);
+        opacity: 0;
+    }
+}
+@media screen and (max-width: 678px) {
+    .carousel .list .item .content{
+        padding-right: 0;
+    }
+    .carousel .list .item .content .title{
+        font-size: 30px;
+    }
+}
+/* Media Queries për pajisje të vogla */
+@media (max-width: 1024px) {
+    .carousel .list .item .title {
+        font-size: 2rem;
+    }
+    .carousel .list .item .topic {
+        font-size: 1.2rem;
+    }
+    .carousel .list .item .des {
+        font-size: 0.9rem;
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel .list .item .title {
+        font-size: 1.5rem;
+    }
+    .carousel .list .item .topic {
+        font-size: 1rem;
+    }
+    .carousel .list .item .des {
+        font-size: 0.85rem;
+        padding: 0.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel .list .item .content {
+        top: 5%;
+        padding: 0.5rem;
+    }
+    .carousel .list .item .title {
+        font-size: 1.2rem;
+    }
+    .carousel .list .item .topic {
+        font-size: 0.9rem;
+    }
+    .carousel .list .item .des {
+        font-size: 0.8rem;
+    }
+    .carousel .list .item .buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+@media screen and (min-width: 992px) {
+    .carousel .list .item .content {
+        margin: 4rem auto;
+        padding: 2rem 3rem;
+        left: 35%;
+    }
+
+    .carousel .list .item .title {
+        font-size: 3rem;
+    }
+
+    .carousel .list .item .topic {
+        font-size: 1.5rem;
+    }
+
+    .carousel .list .item .des {
+        font-size: 1rem;
+    }
+}
+
+/* =========================
+   Tablet & medium screens
+========================= */
+@media screen and (max-width: 991px) {
+    .carousel .list .item .content {
+        width: 95%;
+        padding: 1rem 1.5rem;
+        margin: 2rem auto;
+        left: 50%;
+    }
+
+    .carousel .list .item .title {
+        font-size: 2.5rem;
+    }
+
+    .carousel .list .item .topic {
+        font-size: 1.5rem;
+    }
+
+    .carousel .list .item .des {
+        font-size: 0.95rem;
+    }
+}
+/* FOOTER */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a);
+  color: #e5e7eb;
+  text-align: center;
+  padding: 22px 10px;
+  font-size: 0.95rem;
+  border-top: 3px solid #38bdf8;
+}
+
+footer p {
+  margin: 0;
+  letter-spacing: 0.3px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    font-size: 0.9rem;
+    padding: 18px 8px;
+  }
+}
+
+/* FOOTER BASE */
+.site-footer {
+  background: linear-gradient(135deg, #0a1f33, #102a43);
+  color: #e0e6ed;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* CONTAINER */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+/* BRAND */
+.footer-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cfd8e3;
+}
+
+/* TITLES */
+.footer-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* LINKS */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #cfd8e3;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #4da3ff;
+  padding-left: 5px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #4da3ff;
+  transform: translateY(-4px);
+}
+
+/* BOTTOM */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #b9c3cf;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .footer-container {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .social-icons {
+    justify-content: flex-end;
+  }
+}

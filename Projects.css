@@ -1,0 +1,167 @@
+body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f5f7fa;
+        color: #333;
+      }
+
+ .navbar {
+  background-color: var(--blue-dark) !important;
+  padding: 0.8rem 0;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+/* Logo */
+.navbar-brand {
+  color: var(--white) !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  font-weight: bold;
+}
+
+nav.navbar .navbar-brand {
+  color: #1e1e8d !important;
+}
+
+/* Linket */
+.navbar .nav-link {
+  color: rgba(23, 43, 110, 0.9) !important;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+
+      header {
+  width: 100%;
+  padding: 6rem 1.5rem 3rem; /* top, left-right, bottom */
+  text-align: center;
+  background-color: #f8f9fa; /* mund ta bësh edhe transparent */
+}
+
+header h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem); /* rritet automatikisht sipas madhësisë së ekranit */
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #1a3c6e;
+}
+
+header p {
+  font-size: clamp(1rem, 2.5vw, 1.25rem); /* përshtatet për mobile dhe desktop */
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #1a3c6e;
+}
+
+/* Opsionale: pak ndryshime të veçanta për ekrane shumë të vogla */
+@media (max-width: 480px) {
+  header {
+    padding: 4rem 1rem 2rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+}
+
+
+      .project-card {
+        background-color: white;
+        border: 1px solid #dee2e6;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+
+      .project-card:hover {
+        transform: translateY(-8px);
+      }
+
+      .project-card img {
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        height: 220px;
+        width: 100%;
+        object-fit: cover;
+      }
+
+      .project-card .card-body {
+        padding: 1.5rem;
+      }
+
+      footer {
+        background-color:  #132c52;
+        color: white;
+        text-align: center;
+        padding: 1rem 0;
+        margin-top: 3rem;
+      }
+    .swiper {
+  width: 100%;
+  height: 260px;
+}
+
+.swiper-wrapper {
+  display: flex !important;
+}
+
+.swiper-slide {
+  flex-shrink: 0;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* ===== FOOTER MODERN ===== */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a); /* deep blue */
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+footer span#currentYear {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* Hover efekt (nëse shton linke më vonë) */
+footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    padding: 18px 0;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}

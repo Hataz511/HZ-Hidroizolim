@@ -1,0 +1,118 @@
+
+    body, h2, h3, p, li {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  margin: 0;
+  color: #1a3c6e;
+  line-height: 1.7;
+}
+
+/* Navbar */
+.HZ-navbar .navbar-nav .nav-link.active {
+  color: #ffd700;
+}
+
+/* Seksioni Kryesor */
+#HZ-hidroizolim-catie {
+  padding: 4rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+#HZ-hidroizolim-catie .HZ-section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  color: #1a3c6e;
+}
+
+/* Grid: tekst + foto */
+.HZ-hidroizolim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+.HZ-hidroizolim-text section, .HZ-hidroizolim-text h3 {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: HZ-fadeUp 0.7s forwards;
+  background-color: #ffffff;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  border-left: 6px solid #004080;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgb(17, 17, 91);
+}
+
+.HZ-hidroizolim-text h3:nth-child(1) { animation-delay: 0.2s; }
+.HZ-hidroizolim-text h3:nth-child(2) { animation-delay: 0.4s; }
+.HZ-hidroizolim-text h3:nth-child(3) { animation-delay: 0.6s; }
+.HZ-hidroizolim-text h3:nth-child(4) { animation-delay: 0.8s; }
+.HZ-hidroizolim-text h3:nth-child(5) { animation-delay: 1s; }
+.HZ-hidroizolim-text h3:nth-child(6) { animation-delay: 1.2s; }
+.HZ-hidroizolim-text h3:nth-child(7) { animation-delay: 1.4s; }
+.HZ-hidroizolim-text h3:nth-child(8) { animation-delay: 1.6s; }
+
+@keyframes HZ-fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Foto */
+.HZ-hidroizolim-foto img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(17, 25, 91, 0.15);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: HZ-fadeUp 0.7s forwards;
+  animation-delay: 2s;
+}
+
+/* Footer */
+.HZ-footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a);
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  font-family: 'Poppins', sans-serif;
+}
+
+.HZ-footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+.HZ-footer span#HZ-currentYear {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+.HZ-footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.HZ-footer a:hover {
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .HZ-footer {
+    padding: 18px 0;
+  }
+
+  .HZ-footer p {
+    font-size: 0.9rem;
+  }
+}

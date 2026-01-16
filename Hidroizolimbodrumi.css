@@ -1,0 +1,86 @@
+
+body, h2, p, li {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  margin: 0;
+  color: #1a3c6e;
+  line-height: 1.7;
+}
+
+/* Seksioni */
+#HZ-hidroizolim-bodrumi {
+  padding: 4rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.HZ-section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* Grid */
+.HZ-hidroizolim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* Teksti */
+.HZ-hidroizolim-text section {
+  background: #fff;
+  border-left: 6px solid #004080;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.7s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.HZ-hidroizolim-text h2 {
+  font-size: 1.4rem;
+}
+
+.HZ-tip {
+  background: #e6f0ff;
+  border-left: 5px solid #004080;
+  padding: 1rem;
+  border-radius: 6px;
+  font-style: italic;
+}
+
+/* Foto */
+.HZ-hidroizolim-foto img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+/* Navbar */
+.navbar .navbar-nav .nav-link.active {
+  color: #ffd700;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a);
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  text-align: center;
+}
+
+

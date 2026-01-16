@@ -1,0 +1,183 @@
+/* NAVBAR */
+.custom-navbar {
+  background: #0a2540;
+  transition: all 0.3s ease;
+}
+.custom-navbar .nav-link {
+  color: #ffffff;
+  transition: 0.3s;
+}
+.custom-navbar .nav-link:hover {
+  color: #38bdf8;
+}
+.custom-navbar .btn-primary {
+  background-color: #38bdf8;
+  border: none;
+}
+.custom-navbar .btn-primary:hover {
+  background-color: #2563eb;
+}
+
+/* HERO */
+.hero-section {
+  background: url('https://images.unsplash.com/photo-1581092160607-ee22621dd758') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.hero-section h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+.hero-section p {
+  font-size: 1.25rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+.hero-section .btn {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+}
+
+/* SECTION HEADINGS */
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* BENEFITS CARDS */
+.benefit-card {
+  border-radius: 15px;
+  background-color: #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+.benefit-card i {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+/* COUNTERS */
+.counters h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.counters p {
+  font-size: 1rem;
+  color: #495057;
+}
+
+/* CONTACT BUTTON */
+.section.bg-light .btn {
+  background-color: #0a2540;
+  border: none;
+}
+.section.bg-light .btn:hover {
+  background-color: #2563eb;
+}
+
+/* FOOTER */
+footer {
+  background-color: #0a2540;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .hero-section h1 { font-size: 2rem; }
+  .hero-section p { font-size: 1rem; }
+}
+.hero-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* VIDEO */
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* OVERLAY (blu e errët profesionale) */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 37, 64, 0.7);
+  z-index: 2;
+}
+
+/* TEXT */
+.hero-section h1,
+.hero-section p,
+.hero-section button {
+  z-index: 3;
+  position: relative;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .hero-section h1 { font-size: 2rem; }
+  .hero-section p { font-size: 1rem; }
+}
+/* ===== FOOTER MODERN ===== */
+footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a); /* deep blue */
+  color: #e5e7eb;
+  padding: 24px 0;
+  border-top: 3px solid #38bdf8;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+footer span#currentYear {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* Hover efekt (nëse shton linke më vonë) */
+footer a {
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    padding: 18px 0;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}

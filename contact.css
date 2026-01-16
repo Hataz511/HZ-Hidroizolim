@@ -1,0 +1,140 @@
+
+/* GLOBAL */
+body {
+  background-color: #f0f0f0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.HZ-navbar .nav-link {
+  color: #1a3c6e;
+}
+
+.HZ-navbar .nav-link:hover,
+.HZ-navbar .nav-link.active {
+  color: #004080;
+  font-weight: 600;
+}
+
+/* HEADER */
+.HZ-header {
+  background-color: #0b2744;
+  color: white;
+  text-align: center;
+  padding: 40px 15px;
+}
+
+.HZ-header-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.HZ-header-text {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+/* MAIN */
+.HZ-section-title {
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.HZ-contact-form {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.HZ-btn {
+  background-color: #004080;
+  border: none;
+}
+
+.HZ-btn:hover {
+  background-color: #0066cc;
+}
+
+/* CONTACT INFO */
+.HZ-contact-info {
+  background-color: #e6f0ff;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.HZ-contact-info p {
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+.HZ-footer {
+  background: linear-gradient(135deg, #0a2540, #0f172a);
+  color: #e5e7eb;
+  padding: 40px 20px;
+}
+
+.HZ-footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  justify-content: space-between;
+}
+
+.HZ-footer-column {
+  flex: 1 1 250px;
+  margin-bottom: 20px;
+}
+
+.HZ-footer-title {
+  color: #38bdf8;
+}
+
+.HZ-footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.HZ-footer-links a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.HZ-footer-links a:hover {
+  color: #38bdf8;
+}
+
+.HZ-social-icons a {
+  color: #e5e7eb;
+  font-size: 1.2rem;
+  margin-right: 15px;
+}
+
+.HZ-social-icons a:hover {
+  color: #38bdf8;
+}
+nav.navbar .navbar-brand {
+  color: rgb(32, 32, 123) !important;
+}
+.HZ-footer-subtitle {
+  font-weight: 700;        /* BOLD */
+  text-transform: uppercase; /* AGJENDA → AGJENDA */
+  color: #ffffff;         /* ngjyrë e bardhë */
+}
+/* BOTTOM */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #b9c3cf;
+}
+
+/* RESPONSIVE */
+
+  @media (max-width: 768px) {
+  .footer-bottom {
+    font-size: 0.85rem;
+    padding: 12px 5px;  /* pak më kompakt */
+  }
+}
